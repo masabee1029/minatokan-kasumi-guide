@@ -215,6 +215,7 @@ CRAB = """<div class="wrap">
 <h2 class="fx">Snow crab, Matsuba and king crab</h2>
 <p class="fx">"Snow crab" is the species, and "Matsuba" is what people on this coast call the males. King crab is a different animal, more closely tied to northern waters such as Hokkaido, so you would not expect it as the local catch here.</p>
 <section class="know fx"><h3>Booking for crab season</h3><p>With only 10 rooms, popular winter dates can fill early. When your date is full, the ryokan accepts waiting-list requests by phone or email.</p></section>
+<section class="know fx"><h3>Your allergy, on one Japanese card</h3><p>Your allergy or dietary need can reach the kitchen in clear Japanese. Our free <a data-go="dining-card" href="https://eat-japan.github.io/" target="_blank" rel="noopener">Japan Dining Card</a> lets you pick what you cannot eat and shows one card on your phone, and staff can answer by pointing. The same people behind this guide made it, with text drafted with AI assistance. It works best together with telling the ryokan before you arrive.</p></section>
 """ + ctaband("See this season's crab plans") + closing("A small next step is matching your dates to the season above.", '<a href="how-to-book.html">Would a guide to the booking page help?</a>') + "</div>"
 
 ROOMS = """<div class="wrap">
@@ -345,6 +346,7 @@ for cat, qs in FAQS:
 FAQ = f"""<div class="wrap">
 <p class="small fx" style="margin-top:26px">Answers are rewritten in our own words from the Q&amp;A that Minatokan publishes on Jalan and on its own website, checked {CHECKED}. Some source answers are several years old, so the ryokan's word is always the final one.</p>
 {_f}
+<section class="know fx"><h3>Your allergy, on one Japanese card</h3><p>Your allergy or dietary need can reach the kitchen in clear Japanese. Our free <a data-go="dining-card" href="https://eat-japan.github.io/" target="_blank" rel="noopener">Japan Dining Card</a> lets you pick what you cannot eat and shows one card on your phone, and staff can answer by pointing. The same people behind this guide made it, with text drafted with AI assistance. It works best together with telling the ryokan before you arrive.</p></section>
 {ctaband("Still curious? The ryokan can answer directly")}
 {closing("A quick email with your dates is often the easiest next step.", '<a href="how-to-book.html#ask">Would a ready-to-send sample help?</a>')}
 </div>"""
