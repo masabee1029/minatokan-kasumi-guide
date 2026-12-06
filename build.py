@@ -441,7 +441,7 @@ ABOUT = f"""<div class="wrap">
 </div>"""
 
 PAGES = {
- "index.html": ("Minatokan, Kasumi: Sunset Onsen &amp; Snow Crab Ryokan (Unofficial Guide)", "An English guide to Minatokan, a 10-room onsen ryokan in Kasumi, Hyogo, known for Sea of Japan sunsets and snow crab, 30 minutes from Kinosaki Onsen.", None, None, HOME),
+ "index.html": ("Minatokan Kasumi Ryokan Guide in English: Snow Crab, Sunsets, Access &amp; Booking (Unofficial)", "Plan your stay at Minatokan in English: how to book, the free station pickup, snow crab seasons and sunset times. A 10-room onsen ryokan in Kasumi, Hyogo, 30 minutes from Kinosaki Onsen.", None, None, HOME),
  "sunset.html": ("Japan's 100 Most Beautiful Sunset Spots: Kasumi Ryokan Sunset Guide", "Sunset times by month in Kasumi, the best places to watch over the Sea of Japan, and how to time your evening at Minatokan.", "A sunset worth planning around", "Month-by-month times for Kasumi, one of the coasts behind Minatokan's sunset title.", SUNSET),
  "crab.html": ("Matsuba Crab vs Kasumi Red Snow Crab: Season Guide for Hyogo", "Matsuba crab season, Kasumi red snow crab season, and what crab kaiseki plans cost at Minatokan ryokan in Kasumi, Hyogo.", "Crab, month by month", "Which crab you can taste in Kasumi, and what a full-course plan costs.", CRAB),
  "rooms-baths.html": ("Minatokan Rooms and Onsen: Ryokan with Private Open-Air Bath in Hyogo", "Compare Minatokan's sea-view bath rooms and standard tatami rooms, and learn about the onsen, bath hours and yukata.", "Rooms and baths", "Choose your view and your bath before you choose your plan.", ROOMS),
