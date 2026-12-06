@@ -408,6 +408,7 @@ Arrival: JR Kasumi Station at (time). May I use the free pickup?
 Question: (for example, tattoo policy, food allergy, stairs)
 Thank you very much.</pre>
 <p class="small fx">Telling the ryokan you are writing in English is helpful. We could not confirm how much English the staff use, so short sentences may work best.</p>
+<section class="know fx"><h3>Your allergy, on one Japanese card</h3><p>Your allergy or dietary need can reach the kitchen in clear Japanese. Our free <a data-go="dining-card" href="https://eat-japan.github.io/" target="_blank" rel="noopener">Japan Dining Card</a> lets you pick what you cannot eat and shows one card on your phone, and staff can answer by pointing. The same people behind this guide made it, with text drafted with AI assistance. It works best together with telling the ryokan before you arrive.</p></section>
 {ctaband("Ready when you are")}
 {closing("A small next step is writing down your dates and party size.", 'Which room type sounds right for your stay?')}
 </div>"""
