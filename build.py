@@ -159,7 +159,7 @@ HOME = f"""<section class="hero"><img src="img/hero.jpg" alt="AI-generated image
     ["Summer", "Live squid sashimi, rock oysters, Tajima beef, charcoal BBQ lunch by the beach", "Imagoura Beach, about 3 minutes by car, with a free shuttle"],
     ["Autumn", "Kasumi crab full course, matsutake and other mushrooms, Tajima beef", "Kasumi crab fishing opens September 1"],
     ["Winter", "Matsuba snow crab, tagged Shibayama and Kasumi crab, live crab shabu-shabu", "Snow, crab season at its height, ski slopes from 30 minutes by car"],
-]) + ctaband() + closing("A good small step is comparing the sunset time for your travel month.", '<a href="sunset.html">Which month are you hoping to see Kasumi?</a>') + "</div>"
+]) + """<section class="know fx"><h3>Your allergy, on one Japanese card</h3><p>Your allergy or dietary need can reach the kitchen in clear Japanese. Our free <a data-go="dining-card" href="https://eat-japan.github.io/" target="_blank" rel="noopener">Japan Dining Card</a> lets you pick what you cannot eat and shows one card on your phone, and staff can answer by pointing. The same people behind this guide made it, with text drafted with AI assistance. It works best together with telling the ryokan before you arrive.</p></section>""" + ctaband() + closing("A good small step is comparing the sunset time for your travel month.", '<a href="sunset.html">Which month are you hoping to see Kasumi?</a>') + "</div>"
 
 MONTHS = [("January", "17:10"), ("February", "17:42"), ("March", "18:08"), ("April", "18:33"), ("May", "18:58"), ("June", "19:18"),
           ("July", "19:17"), ("August", "18:52"), ("September", "18:10"), ("October", "17:27"), ("November", "16:55"), ("December", "16:49")]
